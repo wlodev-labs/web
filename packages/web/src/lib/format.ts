@@ -19,6 +19,7 @@ export type TimestampFormat =
     | 'dd MMMM yyyy'
     | 'dd MMMM yyyy HH:mm'
     | 'dd MMMM yyyy HH:mm:ss'
+    | 'dd.MM.yyyy'
     | 'dd.MM.yyyy HH:mm'
     | 'dd.MM.yyyy HH:mm:ss'
     | 'dd-MM-yyyy'
