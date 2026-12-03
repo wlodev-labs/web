@@ -1,5 +1,11 @@
 # @wlodev/web
 
+## 0.9.9
+
+### Patch Changes
+
+- [`8bb88ed`](https://github.com/wlodev-labs/web/commit/8bb88ed167f7e18ddf900758026af1a5a6caf48a) - dd.MM.yyyy timestamp format
+
 ## 0.9.8
 
 ### Patch Changes
